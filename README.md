@@ -43,11 +43,12 @@ The raw reads are in the NCBI Sequence Read Archive, BioProject [PRJNA1542106](h
 2. Run `bash 00_setup_env.sh`.
 3. Run `conda activate lrpcr`.
 4. Open `config.sh`.
-5. Set `PROJECT_DIR` to the path of this folder.
-6. Set `FASTQ_DIR` to your reads folder.
-7. Set `AQ_SAMPLES` to the names of your aquarium control samples.
-8. Set `THREADS` to the number of CPU cores to use.
-9. Optional: set `NCBI_API_KEY`.
+5. Set `FASTQ_DIR` to your reads folder.
+6. Set `AQ_SAMPLES` to the names of your aquarium control samples.
+7. Set `THREADS` to the number of CPU cores to use.
+8. Optional: set `NCBI_API_KEY`.
+
+`PROJECT_DIR` defaults to this folder, so outputs go here.
 
 All other settings in `config.sh` match the published analysis.
 
