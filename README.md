@@ -156,7 +156,7 @@ LR-PCR outputs go to `results/`. MiFish outputs go to `mifish/results/`.
 
 Cite the paper above and the archived code:
 
-> Matthews SA, Scott OM, Ip YCA, Allan EA, Kelly RP. LR-PCR from eDNA: code for long-range PCR nanopore eDNA analysis. Zenodo. https://doi.org/10.5281/zenodo.24734413
+> Matthews SA, Scott OM, Ip YCA, Allan EA, Kelly RP. LR-PCR from eDNA: code for long-range PCR nanopore eDNA analysis. Zenodo. https://doi.org/10.5281/zenodo.24734412
 
 ## Contact
 
