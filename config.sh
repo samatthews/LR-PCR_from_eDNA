@@ -5,8 +5,8 @@
 # ---------------------------------------------------------------------------
 
 # 1. PATHS -------------------------------------------------------------------
-PROJECT_DIR="/Users/stephaniematthews/Documents/Rockfish/MinION_steph/MolEcolRevisions/lrpcr_blast"                 # this folder
-FASTQ_DIR="/Users/stephaniematthews/Documents/Rockfish/MinION_steph/LRPCR_Manuscript_Analysis/LRPCR_20251120/no_sample_id/20251120_2032_MD-100902_FBE54526_4090b961/fastq_pass_raw"             # MinKNOW pass folder with barcodeNN/ subfolders
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"                 # this folder
+FASTQ_DIR="/path/to/fastq_pass"             # MinKNOW pass folder with barcodeNN/ subfolders
                                                 # (duplicate copies of a chunk are used once;
                                                 # non-barcode folders are skipped), or one
                                                 # .fastq/.fastq.gz file per sample

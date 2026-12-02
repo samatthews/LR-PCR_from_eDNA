@@ -17,7 +17,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/config.sh"
 ASSAY_LABEL="MiFish"        # one amplicon: all reads get this label instead of 8.0kb/9.5kb
 
 # 1. PATHS -------------------------------------------------------------------
-MIFISH_DIR="/Users/stephaniematthews/Documents/Rockfish/MinION_steph/MolEcolRevisions/lrpcr_blast/mifish/demux/ontbarcoder"   # one file per sample: .fasta/.fa(.gz), or .fastq(.gz)
+MIFISH_DIR="/path/to/mifish_reads"   # one file per sample: .fasta/.fa(.gz), or .fastq(.gz)
                                      # the file name (minus extension) becomes the sample name
 MIFISH_ROOT="$PROJECT_DIR/mifish"
 READ_DIR="$MIFISH_ROOT/reads"
